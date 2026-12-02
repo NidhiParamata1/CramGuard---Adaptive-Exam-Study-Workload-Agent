@@ -1,0 +1,6 @@
+fastmcp
+mcp
+ollama
+groq
+streamlit
+pydantic
